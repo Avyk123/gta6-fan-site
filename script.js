@@ -79,7 +79,7 @@ window.addEventListener('scroll', () => {
   topbar.classList.toggle('scrolled', window.scrollY > 40);
 }, { passive: true });
 
-const revealItems = document.querySelectorAll('.story-copy, .character, .mission-card, .world-card, .trailer-card, .feature-card, .vehicle-copy, .album-card, .capture, .edition-card, .news-grid article');
+const revealItems = document.querySelectorAll('.story-copy, .character, .campaign-card, .side-grid article, .world-card, .trailer-card, .feature-card, .vehicle-copy, .album-card, .capture, .edition-card, .news-grid article');
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
     if (entry.isIntersecting) {
